@@ -1,0 +1,11 @@
+# Trading Bot — NSE/BSE Algo Trading with Sentiment Analysis
+.env
+__pycache__/
+*.pyc
+data/*.csv
+data/*.parquet
+logs/
+*.log
+.DS_Store
+venv/
+.venv/

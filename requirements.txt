@@ -1,0 +1,27 @@
+# Trading Bot Dependencies
+# Broker API
+smartapi-python==1.4.1
+
+# Data & Analysis
+yfinance==0.2.36
+pandas==2.0.3
+numpy==1.24.4
+ta==0.11.0
+
+# Sentiment Analysis
+openai==1.12.0
+feedparser==6.0.11
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# Visualization
+matplotlib==3.7.5
+
+# Utilities
+loguru==0.7.2
+python-dotenv==1.0.1
+schedule==1.2.1
+
+# Testing
+pytest==8.0.2
+pytest-mock==3.12.0
